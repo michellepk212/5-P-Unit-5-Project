@@ -30,11 +30,23 @@ Select TWO Additional Features to Add
 
     .winter {
       color:azure;
-      font-family:
+      font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     }
 
     .band {
       background-color:darkcyan
+    }
+
+    .date {
+      color:crimson
+    }
+
+    .main {
+    background-color:rgb(26, 111, 190);
+  display:flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+
     }
 
    
@@ -44,6 +56,7 @@ Select TWO Additional Features to Add
   width: 300px;
   height: 300px;
   perspective: 1000px;
+  
 }
 
 .flip-card-inner {
@@ -85,11 +98,11 @@ Select TWO Additional Features to Add
 <h1 class="winter">Why You Should Come to the <span class="concert">Winter Band Concert</span></h1>
 <h2 class="winter">When is the Concert?</h2> 
 <div class="band">
-<p class="winter">The concert is on Saturday, January 23rd and will feature the LaGuardia Concert Band, Symphonic Band, and Wind Symphony.</p>
+<p class="winter">The concert is on <span class="date">Saturday, January 23rd</span> and will feature the LaGuardia Concert Band, Symphonic Band, and Wind Symphony.</p>
 
 
 </div>
-
+<div class="main">
 <div class="flip-card">
   <div class="flip-card-inner">
     <div class="flip-card-front">
@@ -102,6 +115,22 @@ Select TWO Additional Features to Add
       <p>(Have no idea what pieces they are playing but they will always surprise you with their music)</p>
     </div>
   </div>
+</div>
+
+<div class="flip-card">
+  <div class="flip-card-inner">
+    <div class="flip-card-front">
+      <img src="https://i.ytimg.com/vi/JKkN0yo96Z8/maxresdefault.jpg" alt="Avatar" style="width:300px;height:300px;">
+    </div>
+    <div class="flip-card-back">
+      <h1>Symphonic Band</h1> 
+      <p>The Second Band</p> 
+      <p>Will continue the concert after Concert Band and is the second largest band at LaGuardia</p>
+      <p>(Will be premering a new piece for the first time)</p>
+    </div>
+  </div>
+</div>
+
 </div>
 </body>
 </html>
