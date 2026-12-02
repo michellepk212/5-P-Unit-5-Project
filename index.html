@@ -5,7 +5,7 @@ Requirements
 [  ] Three Images
 
 Select TWO Additional Features to Add  
-[ no ] Feature 1 - Flexbox
+[ yes ] Feature 1 - Flexbox
 [ yes ] Feature 2 - Flip Card
 [ no ] Feature 3 - Animation
 [ no ] Feature 4 - Linear Gradient
@@ -35,10 +35,17 @@ Select TWO Additional Features to Add
 
     .band {
       background-color:darkcyan
+      
     }
 
     .date {
       color:crimson
+    }
+
+    .concertband {
+      color:rgb(17, 116, 247);
+      background-color:rgb(115, 29, 185);
+      font-style:oblique;
     }
 
     .main {
@@ -52,6 +59,17 @@ Select TWO Additional Features to Add
 
     }
 
+    a {
+      color:rgb(255, 255, 255)
+    }
+
+    .jazz {
+      margin:20px;
+      padding:20px;
+      border-radius:30px;
+      border-color:aqua; 
+    }
+
 
    
 
@@ -60,6 +78,7 @@ Select TWO Additional Features to Add
   width: 300px;
   height: 300px;
   perspective: 1000px;
+  
   
 }
 
@@ -71,6 +90,7 @@ Select TWO Additional Features to Add
   transition: transform 0.6s;
   transform-style: preserve-3d;
   box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+
 }
 
 .flip-card:hover .flip-card-inner {
@@ -83,11 +103,13 @@ Select TWO Additional Features to Add
   height: 100%;
   -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
+  
 }
 
 .flip-card-front {
   background-color: #bbb;
   color: black;
+  
 }
 
 .flip-card-back {
@@ -102,7 +124,7 @@ Select TWO Additional Features to Add
 <h1 class="winter">Why You Should Come to the <span class="concert">Winter Band Concert</span></h1>
 <h2 class="winter">When is the Concert?</h2> 
 <div class="band">
-<p class="winter">The concert is on <span class="date">Saturday, January 23rd</span> at <span class="date">6:30 PM</span> and will feature the LaGuardia Concert Band, Symphonic Band, and Wind Symphony.</p>
+<p class="winter">The concert is on <span class="date">Saturday, January 23rd</span> at <span class="date">6:30 PM</span> and will feature the LaGuardia <span class="concertband">Concert Band</span>, <span class="concertband">Symphonic Band</span>, and <span class="concertband">Wind Symphony.</span></p>
 
 
 </div>
@@ -124,7 +146,8 @@ Select TWO Additional Features to Add
 <div class="flip-card">
   <div class="flip-card-inner">
     <div class="flip-card-front">
-      <img src="https://i.ytimg.com/vi/keKlS0yvMaw/maxresdefault.jpg" alt="Avatar" style="width:300px;height:300px;">
+      <img 
+      src="https://i.ytimg.com/vi/keKlS0yvMaw/maxresdefault.jpg" alt="Avatar" style="width:300px;height:300px;">
     </div>
     <div class="flip-card-back">
       <h1>Symphonic Band</h1> 
@@ -152,7 +175,8 @@ Select TWO Additional Features to Add
 
 <h2 class="winter"> What to Expect During the Concert</h2>
 
-<img src="https://www.laguardiahs.org/rotating_images/9239/9239_9_1400_0_84.jpg"
+<img class="jazz"
+src="https://www.laguardiahs.org/rotating_images/9239/9239_9_1400_0_84.jpg"
 width="350">
 <div class="band">
 
@@ -167,8 +191,28 @@ Each band is worth celebrating since they have prepared the music since the begi
 <h2 class="winter">Supporting the Music Department</h2>
 
 <div class="band">
-  
+<p class="winter">
+The instrumental department needs money for instruments, music stands, and paper for copying <br>
+Attending concerts will allow the insturmental department to fund for more concerts and trips for the bands as well as orchestras <br>
+As well as attending band concerts, people can support the instrumental department by attending: 
+</p>
+<ul class="winter">
+  <li>Winter/Spring Musicales</li>
+  <li>All School Musical (Guys and Dolls)</li>
+  <li>Operetta Workshop (La Perichole)</li>
+  <li>Winter/Spring Semi-Annual</li>
+  <li>Concerto Concert</li>
+  <li> New Music</li>
+</ul>
+
 </div>
+<h2 class="winter">Past Concerts</h2>
+<div class="band">
+  <p class="winter">*Press the Links*</p>
+<a href="https://www.youtube.com/watch?v=08YNFjhLTNk&list=PLL-HhjF9eMkbpRLvroFSEO8Rn-QHflB-f&index=10">Wind Symphony Spring 2025</a> <br>
+<a href="https://www.youtube.com/watch?v=5rfk5o9Qgtc">Winter Band Concert 2026</a> <br>
+<a href="https://www.youtube.com/watch?v=3wEIADcyMbU">Winter Musicale 2026 (with Concert Band)</a>
+ </div>
 
 </body>
 </html>
